@@ -6,7 +6,7 @@
 
     <groupId>com.probantia.easyconstat</groupId>
     <artifactId>easyconstat-evidence-verifier</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
     <name>EasyConstat Evidence Verifier</name>
     <description>Offline verifier for EasyConstat ASiC-E evidence packages</description>
     <url>https://www.easyconstat.com/</url>
